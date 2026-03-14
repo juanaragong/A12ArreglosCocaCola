@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neural Network Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;900&family=Exo+2:wght@300;400;500;600;700&family=Audiowide&display=swap" rel="stylesheet">
+    <link href="tooplate-neural-style.css" rel="stylesheet">
+</head>
+<body>
+    <canvas id="neural-bg"></canvas>
+
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo-container">
+                <svg class="logo-svg" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="20" r="8" fill="none" stroke="#00ffff" stroke-width="2"/>
+                    <circle cx="25" cy="50" r="8" fill="none" stroke="#ff00ff" stroke-width="2"/>
+                    <circle cx="75" cy="50" r="8" fill="none" stroke="#ff00ff" stroke-width="2"/>
+                    <circle cx="50" cy="80" r="8" fill="none" stroke="#ffff00" stroke-width="2"/>
+                    <line x1="50" y1="28" x2="25" y2="42" stroke="#00ffff" stroke-width="1" opacity="0.6"/>
+                    <line x1="50" y1="28" x2="75" y2="42" stroke="#00ffff" stroke-width="1" opacity="0.6"/>
+                    <line x1="25" y1="58" x2="50" y2="72" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+                    <line x1="75" y1="58" x2="50" y2="72" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+                    <circle cx="50" cy="50" r="5" fill="#00ffff"/>
+                    <line x1="50" y1="28" x2="50" y2="45" stroke="#00ffff" stroke-width="1" opacity="0.6"/>
+                    <line x1="50" y1="55" x2="50" y2="72" stroke="#ffff00" stroke-width="1" opacity="0.6"/>
+                    <line x1="33" y1="50" x2="45" y2="50" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+                    <line x1="55" y1="50" x2="67" y2="50" stroke="#ff00ff" stroke-width="1" opacity="0.6"/>
+                </svg>
+                <span class="logo-text">Aragon</span>
+            </a>
+
+            <div class="mobile-menu-toggle" id="mobile-toggle">
+                <span></span><span></span><span></span>
+            </div>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Acerca de mí</a></li>
+                    <li><a href="#projects">Proyectos</a></li>
+                    <li><a href="#skills">Habilidades</a></li>
+                    <li><a href="#contact">Contacto</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="glitch" data-text="Ing. Juan Aragon">Ing. Juan Aragon</h1>
+            <p class="subtitle">Docente y Programador</p>
+        </div>
+        <a href="#about" class="scroll-btn">
+            <div class="scroll-btn-inner">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
+                </svg>
+            </div>
+        </a>
+    </section>
+
+    <section id="about" class="fade-in">
+        <h2 class="section-title">Acerca de mí</h2>
+        <div class="about-container">
+            <div class="about-image">
+                <div class="profile-img-wrapper">
+                    <div class="profile-img"><span>JA</span></div>
+                </div>
+            </div>
+            <div class="about-content">
+                <h3>Juan Aragon</h3>
+                <p>
+                    Docente en el Instituto Tecnológico Superior de Lerdo y Gerente de Sistemas en el sector privado.
+                    Poseo una Maestría en Administración y Tecnologías de la Información, lo que me permite integrar la
+                    gestión empresarial con la innovación tecnológica. Mi labor se centra en formar profesionales
+                    competentes en programación y en promover el uso estratégico de la tecnología.
+                </p>
+                <div class="about-stats">
+                    <div class="stat-card"><div class="stat-number">10+</div><div class="stat-label">Proyectos</div></div>
+                    <div class="stat-card"><div class="stat-number">15+</div><div class="stat-label">Años Exp.</div></div>
+                    <div class="stat-card"><div class="stat-number">5+</div><div class="stat-label">Clientes</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="fade-in">
+        <h2 class="section-title">Recursos</h2>
+        <div class="projects-grid">
+            <div class="glass-card project-card"><h3>Fundamentos de Programación</h3><p>Contenido base para iniciar en lógica y algoritmia.</p></div>
+            <div class="glass-card project-card"><h3>Programación Orientada a Objetos</h3><p>Conceptos de clases, objetos y diseño modular.</p></div>
+            <div class="glass-card project-card"><h3>Estructura de Datos</h3><p>Listas, pilas, colas y árboles con ejemplos prácticos.</p></div>
+            <div class="glass-card project-card"><h3>Tópicos Avanzados de Programación</h3><p>Buenas prácticas y resolución de problemas complejos.</p></div>
+            <div class="glass-card project-card"><h3>Python Básico</h3><p>Introducción guiada para crear scripts y automatizaciones.</p></div>
+            <div class="glass-card project-card"><h3>Fundamentos de Bases de Datos</h3><p>Modelado relacional y consultas SQL esenciales.</p></div>
+        </div>
+    </section>
+
+    <section id="skills" class="fade-in">
+        <h2 class="section-title">Habilidades</h2>
+        <div class="skills-container">
+            <div class="skill-node"><span>HTML5</span></div>
+            <div class="skill-node"><span>CSS3</span></div>
+            <div class="skill-node"><span>JavaScript</span></div>
+            <div class="skill-node"><span>React</span></div>
+            <div class="skill-node"><span>SQL</span></div>
+            <div class="skill-node"><span>C#</span></div>
+        </div>
+    </section>
+
+    <section id="contact" class="fade-in">
+        <h2 class="section-title">Contacto</h2>
+        <form class="contact-form glass-card">
+            <div class="form-group"><input type="text" placeholder="Tu nombre" required></div>
+            <div class="form-group"><input type="email" placeholder="Tu correo" required></div>
+            <div class="form-group"><textarea rows="5" placeholder="Tu mensaje" required></textarea></div>
+            <button type="submit" class="neural-btn">Enviar mensaje</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Portafolio de Juan Aragon.</p>
+        </div>
+    </footer>
+
+    <script src="tooplate-neural-scripts.js"></script>
+</body>
+</html>
